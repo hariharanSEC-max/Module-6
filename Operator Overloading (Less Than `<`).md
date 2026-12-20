@@ -40,7 +40,8 @@ ob1 = A(10)
 ob2 = A(20)
 
 print(ob1 < ob2)
-## Output
 ~~~
+## Output
+ob1 is less than ob2
 ## Result
 The Python program successfully demonstrates operator overloading by overloading the less than (<) operator using the __lt__() method.
